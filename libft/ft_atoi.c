@@ -1,4 +1,4 @@
-int atoi(const char *nptr)
+int ft_atoi(const char *nptr)
 {
 int a;
 int b;
